@@ -1,0 +1,304 @@
+/* ======================== */
+/* ROOT VARIABLES */
+:root{
+  --primary:#1B5E20;
+  --secondary:hsl(118, 39%, 49%);
+  --accent:#8D6E63;
+  --bg-light:#F5F5DC;
+  --bg-dark:#0F172A;
+  --text-light:#fff;
+  --text-dark:#222;
+  --glass-bg:rgba(255,255,255,0.1);
+  --glass-dark:rgba(0,0,0,0.3);
+}
+
+/* ======================== */
+/* BODY */
+body{
+  margin:0;
+  font-family: 'Outfit','Poppins', Arial, sans-serif;
+  background:var(--bg-dark);
+  color:var(--text-light);
+  scroll-behavior:smooth;
+}
+
+/* ======================== */
+/* DARK/LIGHT THEME */
+body.light{
+  background:var(--bg-light);
+  color:var(--text-dark);
+}
+
+/* ======================== */
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  padding:15px 50px;
+  z-index:100;
+  background:var(--glass-bg);
+  backdrop-filter:blur(15px);
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+  transition:0.4s;
+  border-radius:0 0 15px 15px;
+}
+
+body.light .navbar{
+  background:var(--glass-dark);
+}
+
+.navbar h2{
+  font-weight:600;
+  letter-spacing:1px;
+  font-size:22px;
+  color:var(--text-light);
+}
+.navbar span{
+    display: block;
+}
+.navbar nav a{
+  margin:0 15px;
+  text-decoration:none;
+  color:var(--text-light);
+  font-weight:500;
+  transition:0.3s;
+}
+
+.navbar nav a:hover{
+  color:var(--secondary);
+  transform:scale(1.05);
+}
+
+#themeToggle{
+  padding:8px 15px;
+  border:none;
+  background:var(--secondary);
+  color:white;
+  border-radius:12px;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:600;
+  z-index:100; /* important */
+  position:relative;
+}
+
+#themeToggle:hover{
+  background:var(--primary);
+}
+
+/* ======================== */
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 80px;
+  background:linear-gradient(to bottom right,var(--primary),var(--secondary));
+  background-image: url(https://www.bing.com/th/id/OIP.KhJp__hj1G08Cf6-juyiwgHaEo?w=193&h=135&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2);
+  position: center;
+  background-size: cover;
+  position:relative;
+  overflow:hidden;
+  border-bottom-left-radius:50px;
+  border-bottom-right-radius:50px;
+}
+
+.hero-text{
+  max-width:600px;
+}
+
+.hero-text h1{
+  font-size:48px;
+  line-height:1.2;
+  margin-bottom:20px;
+  color:white;
+}
+
+.hero-text p{
+  font-size:18px;
+  margin-bottom:25px;
+  color:rgba(255,255,255,0.9);
+}
+
+.hero-text .btn{
+  padding:12px 28px;
+  font-size:16px;
+  border:none;
+  border-radius:8px;
+  background:var(--accent);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero-text .btn:hover{
+  transform:scale(1.05);
+  background:var(--secondary);
+}
+
+/* Hero 3D container */
+#hero3d{
+  width:400px;
+  height:400px;
+}
+
+/* ======================== */
+/* FEATURED PLANTS */
+.plant-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:30px;
+  justify-content:center;
+  padding:60px 20px;
+}
+
+
+.plant-card {
+  width:260px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+  transition:0.5s;
+  text-align:center;
+  cursor:pointer;
+  padding-bottom:15px;
+}
+
+.plant-card h3 {
+  margin:10px 0 5px;
+  font-size:20px;
+  color: var(--secondary);
+}
+
+.plant-card p {
+  margin-bottom:10px;
+  font-style:italic;
+  color: rgba(255,255,255,0.9);
+}
+
+.plant-card:hover {
+  transform:translateY(-15px) scale(1.05);
+  box-shadow:0 20px 50px rgba(0,0,0,0.4);
+  background: rgba(255,255,255,0.1);
+}
+#plants h2{
+    text-align: center;
+    margin-top: 10px;
+   
+}
+
+/* ======================== */
+/* GALLERY */
+#gallery{
+  padding:60px 20px;
+  text-align:center;
+}
+
+#search{
+  padding:10px 15px;
+  border-radius:10px;
+  border:none;
+  margin-bottom:30px;
+  width:250px;
+  font-size:16px;
+}
+
+#galleryGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:25px;
+  justify-items:center;
+}
+
+#galleryGrid img{
+  width:200px;
+  height:200px;
+  object-fit:cover;
+  border-radius:15px;
+  transition:0.4s;
+}
+
+#galleryGrid img:hover{
+  transform:scale(1.1);
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* ======================== */
+/* MAP */
+
+#mapSection {
+  padding:60px 20px;
+  text-align:center;
+}
+
+#mapSection h2 {
+  margin-bottom:30px;
+  font-size:36px;
+}
+
+#map {
+  margin:0 auto;
+  width:90%;
+  height:500px;
+  border-radius:20px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.3);
+}
+/* ======================== */
+/* CTA */
+.cta{
+  background:var(--primary);
+  padding:80px 20px;
+  text-align:center;
+  border-radius:50px 50px 0 0;
+}
+
+.cta h2{
+  font-size:36px;
+  margin-bottom:25px;
+}
+
+.cta .btn{
+  padding:15px 30px;
+  font-size:18px;
+  background:var(--secondary);
+}
+
+/* ======================== */
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  background:var(--glass-dark);
+  color:rgba(255,255,255,0.8);
+  font-size:14px;
+}
+
+/* ======================== */
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{
+    flex-direction:column;
+    padding:50px 20px;
+  }
+
+  #hero3d{
+    width:300px;
+    height:300px;
+    margin-top:20px;
+  }
+
+  .plant-grid{
+    gap:20px;
+  }
+
+  .plant-card{
+    width:220px;
+  }
+}

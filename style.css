@@ -99,7 +99,7 @@ body.light .navbar{
   align-items:center;
   padding:0 80px;
   background:linear-gradient(to bottom right,var(--primary),var(--secondary));
-  background-image: url(https://www.bing.com/th/id/OIP.KhJp__hj1G08Cf6-juyiwgHaEo?w=193&h=135&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2);
+background-image: url(https://www.bing.com/th/id/OIP.jlbNY1n-fJZMTVKc28HPPQHaJ4?w=193&h=257&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2);
   position: center;
   background-size: cover;
   position:relative;
@@ -301,4 +301,28 @@ footer{
   .plant-card{
     width:220px;
   }
+.navbar nav{
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:var(--glass-bg);
+    backdrop-filter:blur(15px);
+    flex-direction:column;
+    align-items:center;
+    max-height:0;
+    overflow:hidden;
+    transition:0.4s;
+  }
+
+  .navbar nav a{
+    margin:15px 0;
+    font-size:18px;
+  }
+
+  /* active menu */
+  .navbar nav.active{
+    max-height:300px;
+  }
+}
 }
